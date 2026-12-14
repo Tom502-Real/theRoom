@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_narrator_steelbarrier",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.9531972,
+  "exportDir":"",
+  "name":"snd_narrator_steelbarrier",
+  "parent":{
+    "name":"Narrator",
+    "path":"folders/Audio/Narrator.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_narrator_steelbarrier.ogg",
+  "volume":1.0,
+}

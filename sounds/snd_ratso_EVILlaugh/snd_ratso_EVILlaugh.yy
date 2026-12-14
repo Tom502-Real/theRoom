@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_ratso_EVILlaugh",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.7963492,
+  "exportDir":"",
+  "name":"snd_ratso_EVILlaugh",
+  "parent":{
+    "name":"Narrator",
+    "path":"folders/Audio/Narrator.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_ratso_EVILlaugh.ogg",
+  "volume":1.0,
+}

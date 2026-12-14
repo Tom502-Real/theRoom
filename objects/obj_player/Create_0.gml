@@ -1,0 +1,15 @@
+hsp = 0;
+vsp = 0;
+verdir = "down";
+dir = "left";
+recentdir = verdir;
+movespd = 1.5;
+walknoise = audio_play_sound(snd_walk, 1, true);
+audio_pause_sound(walknoise);
+interacttime = 0;
+myzone = noone;
+walking = false;
+canmove = false;
+visible = false;
+hp = 3;
+takencareof = false;

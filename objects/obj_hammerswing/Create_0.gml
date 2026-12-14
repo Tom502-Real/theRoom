@@ -1,0 +1,1 @@
+audio_play_sound(snd_bang, 1, false, global.vol[0], 0, 0.7);
